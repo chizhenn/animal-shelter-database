@@ -1,4 +1,4 @@
--- SPCA Selangor animal shelter database (Oracle / Oracle APEX)
+-- Animal shelter database (Oracle / Oracle APEX)
 -- 12 tables in 3NF + adoption-eligibility trigger
 
 CREATE TABLE STAFF (

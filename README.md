@@ -1,8 +1,8 @@
-# SPCA Animal Shelter Database
+# Animal Shelter Database
 
-A relational database and Oracle APEX app for SPCA Selangor, an animal welfare organisation. It replaces scattered manual records for animals, medical care, adoptions, volunteers, donations and sponsorships.
+A relational database and Oracle APEX app for an animal welfare organisation in Malaysia. It replaces scattered manual records for animals, medical care, adoptions, volunteers, donations and sponsorships.
 
-Database course group project. I was the group leader. The business rules came from an interview with SPCA Selangor's marketing manager.
+Database course group project. I was the group leader. The business rules came from an interview with the organisation's marketing manager.
 
 **Tech:** Oracle SQL, PL/SQL, Oracle APEX, Lucidchart (ERD)
 
